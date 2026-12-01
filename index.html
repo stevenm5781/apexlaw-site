@@ -332,9 +332,13 @@
         </p>
     </div>
     <footer>
-        <p>&copy; 2026 Apex Law. All Rights Reserved.</p>
+        <p>&copy; <span id="copyright-year">2026</span> Apex Law. All Rights Reserved.</p>
         <p>Liability limited by a scheme approved under Professional Standards Legislation.</p>
     </footer>
+    <script>
+        // Keep the footer copyright year current; static value above is the no-JS fallback.
+        document.getElementById('copyright-year').textContent = new Date().getFullYear();
+    </script>
     
 </body>
 </html>
